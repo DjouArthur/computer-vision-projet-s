@@ -1,0 +1,31 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Large media assets and generated outputs
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Model weights and downloaded model archives
+*.caffemodel
+*.caffemodel.zip*
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pb
+
+# PyCharm project metadata
+.idea/
